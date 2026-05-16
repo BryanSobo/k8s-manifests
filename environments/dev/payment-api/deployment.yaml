@@ -19,7 +19,7 @@ spec:
     spec:
       containers:
       - name: payment-api
-        image: nginx:1.21
+        image: nginx:1.25
         ports:
         - containerPort: 80
         resources:
